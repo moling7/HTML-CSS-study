@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <title>表格_基本结构</title>
+</head>
+
+<body>
+    <!-- 表格<table>分为以下几个结构：表格标题<caption>、表格头部(thead)、表格主体(tbody)、表格脚注<tfoot>（脚注非必须） -->
+    <!-- 行用<tr>,头部其中的单元格用<th>，主体、脚注里的单元格用<td> -->
+    <table border="1">
+        <!-- 表格标题 -->
+        <caption>学生信息</caption>
+        <!-- 表格头部 -->
+        <thead>
+            <th>姓名</th>
+            <th>性别</th>
+            <th>年龄</th>
+            <th>民族</th>
+            <th>政治面貌</th>
+        </thead>
+        <!-- 表格主体 -->
+        <tbody>
+            <tr>
+                <td>张三</td>
+                <td>男</td>
+                <td>18</td>
+                <td>汉族</td>
+                <td>团员</td>
+            </tr>
+            <tr>
+                <td>李四</td>
+                <td>女</td>
+                <td>20</td>
+                <td>满族</td>
+                <td>群众</td>
+            </tr>
+            <tr>
+                <td>王五</td>
+                <td>男</td>
+                <td>19</td>
+                <td>回族</td>
+                <td>党员</td>
+            </tr>
+            <tr>
+                <td>赵六</td>
+                <td>女</td>
+                <td>21</td>
+                <td>壮族</td>
+                <td>团员</td>
+            </tr>
+        </tbody>
+        <!-- 表格脚注 -->
+        <tfoot>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>共计：4人</td>
+        </tfoot>
+    </table>
+</body>
+
+</html>
