@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <title>表单_基本结构</title>
+</head>
+
+<body>
+    <!-- action的参数是所用的搜索引擎 -->
+    <form action="https://www.baidu.com/s">
+        <!-- 搜索所用name后参数只能为wd     -->
+        <input type="text" name="wd">
+        <button>去百度搜索</button>
+    </form>
+    <hr>
+    <!-- form身上还有mathod这个方法，参数有get，post -->
+    <form action="https://search.jd.com/search">
+        <input type="text" name="keyword">
+        <button>去京东搜索</button>
+    </form>
+</body>
+
+</html>
